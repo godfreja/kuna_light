@@ -1,0 +1,10 @@
+{
+  "domain": "kuna_light",
+  "name": "Kuna Light",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/",
+  "iot_class": "cloud_polling",
+  "requirements": [],
+  "version": "0.2.0"
+}

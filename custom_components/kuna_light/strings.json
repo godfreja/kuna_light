@@ -1,0 +1,34 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Kuna light",
+        "description": "Sign in with your Kuna app account and enter the light's serial number (shown in the Kuna app's device settings, and in your old Homebridge config).",
+        "data": {
+          "email": "Email",
+          "password": "Password",
+          "serial": "Serial number"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Kuna rejected the email or password.",
+      "cannot_connect": "Couldn't reach Kuna, or that serial number wasn't found on this account.",
+      "no_bulb": "That device doesn't report a bulb state."
+    },
+    "abort": {
+      "already_configured": "This light is already set up."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Kuna light polling",
+        "description": "How often to check the bulb's state with Kuna. Commands are always sent immediately. If Kuna errors or rate-limits, polling backs off up to once an hour and recovers on its own.",
+        "data": {
+          "poll_minutes": "Poll interval (minutes)"
+        }
+      }
+    }
+  }
+}
